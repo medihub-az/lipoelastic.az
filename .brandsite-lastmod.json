@@ -1,86 +1,86 @@
 {
   "index.html": {
-    "sha256": "63881f1c41385771b84b5cf3685298040d55d55498be03eb1df27a9437152b09",
+    "sha256": "c8d7ca5e12158f77fd9ddf379a0ad30d38d0c802e8a1d2ecf4f48666f6c0e257",
     "lastmod": "2026-12-02"
   },
   "en/index.html": {
-    "sha256": "9fee9a609b65630d361daf1d4eab8e375ab5f3640f3b52de7a0cd8b2e20595d0",
+    "sha256": "5e30ac789bce5a97160c9224e2659fe535a9e53b1daef4fea4c5463d583ef1ce",
     "lastmod": "2026-12-02"
   },
   "ru/index.html": {
-    "sha256": "631ac76d732973ad3f758fefc8072934b12018b6958f7d69a8f079c92e8f66bb",
+    "sha256": "7cca9a1a539b42a65b995b6664ae079137a2565376ca52c2745f8e0f717e23a0",
     "lastmod": "2026-12-02"
   },
   "faydali-melumatlar/index.html": {
-    "sha256": "faddeeaf8ca506bf3445847d15ab2e9aae9a6766ff06b5b80491cdc7d636297b",
+    "sha256": "2d27067b320d7d6176291825c03897a120aaab728d3443e2885a77ca11cc1afb",
     "lastmod": "2026-12-02"
   },
   "en/faydali-melumatlar/index.html": {
-    "sha256": "0b31e3d1c93ff802e71cba437ef83ebead707ec9fcad50b0bfac0a6540bbbe15",
+    "sha256": "3a545c0bb21d8610674982323bc2411bf986a31e07d9f8d32bce58bc0d0a61f7",
     "lastmod": "2026-12-02"
   },
   "ru/faydali-melumatlar/index.html": {
-    "sha256": "a25592cfa0fbcbf31ef11bb3f2e885d45fc65ca987b83d6d74a05adea050a007",
+    "sha256": "3db4d315cd437f9ac10e408c5d43c8a72fc776b55d841dc4fb87a9e48434918c",
     "lastmod": "2026-12-02"
   },
   "elaqe/index.html": {
-    "sha256": "4c1a5a1623e6665361c8297edcc18ba5393a0935e193d01f7282e29c7a34ed43",
+    "sha256": "8d6284cb4ec29225a35a95f3cc73406e4e0e89bcc52c12dc92f086fcf51ec315",
     "lastmod": "2026-12-02"
   },
   "en/elaqe/index.html": {
-    "sha256": "c0441db945bc711bc93fd50c20bfae702a81455ecd04b9a4aef10e35402dc0d8",
+    "sha256": "401064a009bca1f004415ad88426bc8084738cee066b0b30bf85957b64a1fc97",
     "lastmod": "2026-12-02"
   },
   "ru/elaqe/index.html": {
-    "sha256": "201b746d7c5123667f336e9e0c90a479a9eb6dccd4cacf93bf218190b4050152",
+    "sha256": "8b96c90a874187e61eff05d13a6be31cdeddf3a71afe56ce1a4e64ae0e5820af",
     "lastmod": "2026-12-02"
   },
   "mexfilik-siyaseti/index.html": {
-    "sha256": "405b57cf1ccc183d388fd015291113d23d186b757ba6cadb059f99d0bcbb7bb3",
+    "sha256": "06629b932fad63f4a02ae7f121ca4e4f9e8f77397ff330797967febd9f4538d8",
     "lastmod": "2026-12-02"
   },
   "en/mexfilik-siyaseti/index.html": {
-    "sha256": "1c97c131424520756924574bdc5813c7aad1e362792670b64744245243404ff7",
+    "sha256": "03660e574406f92dd31233c28203c8be91916433f31387e5b610ffdb6fb6d079",
     "lastmod": "2026-12-02"
   },
   "ru/mexfilik-siyaseti/index.html": {
-    "sha256": "b7ec9aedcec9520189e51e205c877dd3376be2e580d6baab1b6849f527ad27a9",
+    "sha256": "f3e022e75cd2a52acfaee948f7443dbaacc3e4858ac41ce093d3ad719c07530d",
     "lastmod": "2026-12-02"
   },
   "kuki-bildirisi/index.html": {
-    "sha256": "6d79c9f86b6f91adf3a42f4b358b373e9fc25637bd07198fd836afd3b49c6ff9",
+    "sha256": "e1e7b5ab39f58778e05a330417fbf713a61bf9b91194ebea6d35e7c935454701",
     "lastmod": "2026-12-02"
   },
   "en/kuki-bildirisi/index.html": {
-    "sha256": "2f88d23b8707fbf5ad9ab880ddf2d0d57af5daa2a4715a6e1b661594ff8c55f5",
+    "sha256": "f56fdfbf3d5d62cd55bae8ec34fb4465d572abc00aa27c63fef86448a39e6849",
     "lastmod": "2026-12-02"
   },
   "ru/kuki-bildirisi/index.html": {
-    "sha256": "5eb25ae08742ba78c7e52b2e6373cb2954c6a80ec92fb0c157088febbd738d86",
+    "sha256": "84855edccb9b6bc51eca0e92587207422902fb915c9956a2ec3dea4633519667",
     "lastmod": "2026-12-02"
   },
   "istifade-sertleri/index.html": {
-    "sha256": "5107d08fcf335fb5f361df7cfaf4e181ffb98e439ee716affde1a547fb6ec8b6",
+    "sha256": "c68e4217f8e1a2b6ef0c5ff24f6dd9d2d4711bddae2529358a5f9b04e2589e7a",
     "lastmod": "2026-12-02"
   },
   "en/istifade-sertleri/index.html": {
-    "sha256": "69462cc47b705ac498a8fc88e836dbd09c101008870473ae0274cd2a550523e6",
+    "sha256": "7ad550a64ae554cdf1e997edd6b025f4331602422f9a206b896412fa64b8db0a",
     "lastmod": "2026-12-02"
   },
   "ru/istifade-sertleri/index.html": {
-    "sha256": "6c3ca8329a029216cc331e3d5d7a481bdd723bb2a1ae663315a805fc2be7022a",
+    "sha256": "c65a2641dae9307b876fe332dd40e26e1aecad1b2e444140ca91eb53b5bb0974",
     "lastmod": "2026-12-02"
   },
   "tibbi-melumat/index.html": {
-    "sha256": "e6a6f59df0de2b6feb5e58c6d91fae6cc6adac6b673c7eadbf777f24b2720747",
+    "sha256": "9f028f33c6dc8677a3d6133595dc8c702147db9aa9922304b0ed9890ed16ea97",
     "lastmod": "2026-12-02"
   },
   "en/tibbi-melumat/index.html": {
-    "sha256": "4300aad25cfb8acf030e949b6d29650ae2e4f5562ca16833ffb4bb41939601d9",
+    "sha256": "d44c4835fef789d048570c3cf0bfe82890cc39d782c5c8099564cb3719f5a051",
     "lastmod": "2026-12-02"
   },
   "ru/tibbi-melumat/index.html": {
-    "sha256": "8c3a36bb7fdfad4e34534b4fd98da5158f7ff41dd4a968d8f294fdd9a7435b81",
+    "sha256": "cd65caf369886fe176197da176f69ceab02db8523260f5a6bdea1f0e778404a2",
     "lastmod": "2026-12-02"
   }
 }
